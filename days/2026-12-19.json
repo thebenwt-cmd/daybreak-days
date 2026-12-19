@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-19",
+  "song": {
+    "country": "Turkmenistan",
+    "mapName": "Turkmenistan",
+    "themeId": "turkmenistan",
+    "title": "Han Kepderi",
+    "artist": "Gunesh",
+    "genre": "Jazz-rock fusion",
+    "era": "1980s",
+    "spotify": "https://open.spotify.com/search/Gunesh%20Han%20Kepderi",
+    "about": "Gunesh was a state-backed band from Soviet-era Turkmenistan, formed in the 1970s, that blended jazz, prog rock and traditional Turkmen music. Roughly 65 musicians passed through the group over the years, led on drums by Rishad Shafi, whom Peter Gabriel reportedly admired enormously.",
+    "story": "Han Kepderi sits on the band's self-titled album, Gunesh, and is one of its calmer moments. Where other tracks race between prog and jazz, this one leans into the softer, more melodic side of their sound.",
+    "listen": "Listen for the way Turkmen melodic phrasing, the kind usually heard on the two-stringed dutar, is carried by a jazz-rock band.",
+    "next": "Ashkhabad"
+  },
+  "word": {
+    "word": "Toý",
+    "lang": "Turkmen · Turkmenistan",
+    "meaning": "A celebration feast, most of all a wedding: a gathering of family and neighbours with music, food and dancing."
+  },
+  "art": {
+    "title": "Tekke Main Carpet",
+    "artist": "Tekke Turkmen weavers",
+    "year": "Early 19th century",
+    "link": "https://www.metmuseum.org/art/collection/search/447504",
+    "look": "This large wool carpet was made as the main floor covering of a Turkmen family's tent. Let your eye travel along the rows of repeated guls, the medallion-like motifs that served as a tribe's emblem. Then look closely at one gul and notice how hand-knotting gives each repeat tiny differences."
+  },
+  "quote": {
+    "text": "If your neighbor is happy you will be happy too.",
+    "by": "Turkmen proverb"
+  },
+  "story": {
+    "name": "Leyli Shyhmadova",
+    "place": "Dashoguz and Turkmenbashi, Turkmenistan",
+    "title": "A former biology teacher inspiring tens of thousands of young naturalists",
+    "body": "Leyli Shyhmadova grew up in a village in Dashoguz province and taught biology before turning her love of nature into a calling. In 2022 she founded Ýaş Tebigatçy, meaning 'Young Naturalist', a youth group that now reaches around 70,000 young people. Its projects include clean-ups along the Caspian coast at Turkmenbashi with UNDP and UNEP. Next she plans science masterclasses, documentaries about Turkmenistan's landscapes and conservation training for young people around the country.",
+    "source": "UNDP Turkmenistan",
+    "url": "https://www.undp.org/index%2Ephp/node/617271"
+  },
+  "life": [
+    "Green tea, gök çaý, is drunk all year round and at all hours, and 'chai' can also mean sitting down together for a meal or a visit.",
+    "Chorek, a round flat loaf baked in a clay tamdyr oven, is treated with great respect: it is broken by hand rather than cut and never placed on the ground.",
+    "Melons are a national favourite, often eaten in place of sweets and given as gifts to welcome guests, and the country even has its own Melon Day."
+  ],
+  "reads": [
+    {"cat": "Creativity and making", "sub": "Film-making", "title": "4 Tips to Make Your First Short Without Any School (or Money)", "line": "A self-taught YouTuber shares how she made her first short film with no budget, from storyboarding to good sound.", "url": "https://nofilmschool.com/four-tips-short-no-budget"},
+    {"cat": "Nature and outdoors", "sub": "Wild swimming", "title": "Expert tips for beginner swimmers", "line": "Three seasoned outdoor swimmers on cold water, safe spots, nerves and the little kit you need.", "url": "https://www.outdoorswimmingsociety.com/beginners-guide-to-outdoor-swimming/"},
+    {"cat": "Ideas and thinking", "sub": "Stoicism", "title": "The Dichotomy of Control: a Stoic Device for a Tranquil Mind", "line": "How Epictetus's simple split between what is and isn't up to us leads to calm.", "url": "https://philosophybreak.com/articles/dichotomy-of-control-a-stoic-device-for-a-tranquil-mind"},
+    {"cat": "Learning and work", "sub": "Careers and portfolios", "title": "Career Portfolios: Examples and How To Make One", "line": "What a career portfolio is and how to gather your best work, skills and wins into one.", "url": "https://www.upwork.com/resources/career-portfolio-basics"},
+    {"cat": "Living well", "sub": "Slow living", "title": "Slow Living 101: What is Slow Living? (+ Infographic)", "line": "A friendly primer on slow living, with pointers to books, podcasts and blogs to go deeper.", "url": "https://sloww.co/slow-living-101"},
+    {"cat": "Tech, but gentle", "sub": "AI explained plainly", "title": "How Do Generative AI Systems Work?", "line": "A plain explanation of AI chatbots as prediction machines rather than databases of facts.", "url": "https://www.nngroup.com/articles/how-ai-works/"},
+    {"cat": "Odd and delightful", "sub": "Good-news stories", "title": "A good yarn is the key to living well in Edgeley", "line": "A library knitting and crochet group in Stockport has spent nearly six years stitching friendships and gifts for local charities.", "url": "https://www.stockport.gov.uk/news/a-good-yarn-is-the-key-to-living-well-in-edgeley"}
+  ],
+  "sources": [
+    "https://www.200worldalbums.com/amp/turkmenistan-gunesh-gunesh",
+    "https://globalvoices.org/2014/07/03/five-things-you-need-to-know-about-turkmen-weddings/",
+    "https://metmuseum.org/art/collection/search/447504",
+    "https://www.advantour.com/turkmenistan/traditions.htm",
+    "https://www.undp.org/index%2Ephp/node/617271",
+    "https://factsanddetails.com/central-asia/Turkmenistan/sub8_7b/entry-4820.html",
+    "https://nofilmschool.com/four-tips-short-no-budget",
+    "https://www.outdoorswimmingsociety.com/beginners-guide-to-outdoor-swimming/",
+    "https://philosophybreak.com/articles/dichotomy-of-control-a-stoic-device-for-a-tranquil-mind",
+    "https://www.upwork.com/resources/career-portfolio-basics",
+    "https://sloww.co/slow-living-101",
+    "https://www.nngroup.com/articles/how-ai-works/",
+    "https://www.stockport.gov.uk/news/a-good-yarn-is-the-key-to-living-well-in-edgeley"
+  ]
+}
