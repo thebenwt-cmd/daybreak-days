@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-21",
+  "song": {
+    "country": "Georgia", "mapName": "Georgia", "themeId": "georgia",
+    "title": "Olei", "artist": "Nino Katamadze & Insight",
+    "genre": "Art jazz", "era": "2000s",
+    "spotify": "https://open.spotify.com/search/Nino%20Katamadze%20Olei",
+    "about": "Nino Katamadze was born in 1972 in Kobuleti, on Georgia's Black Sea coast in Adjara, and studied singing at the Batumi Music Institute. In 1999 she formed the band Insight with guitarist Gocha Kacheishvili, and she writes nearly all of their music. She calls her style 'art jazz', a blend of Georgian song and modern world music with touches of jazz, rock and psychedelia.",
+    "story": "'Olei' is one of her best-loved songs, and it has no real words at all: Katamadze sings pure, wordless vocal sounds. Live, she improvises around it, so no two performances are quite the same.",
+    "listen": "Listen for how her voice works like an instrument, shaping melody and feeling without any words to lean on.",
+    "next": "Mgzavrebi"
+  },
+  "word": {
+    "word": "Shemomedjamo (შემომეჭამა)",
+    "lang": "Georgian · Georgia",
+    "meaning": "The feeling of carrying on eating after you're already full, simply because the food is so delicious. A fitting word for a country famous for its feasts."
+  },
+  "art": {
+    "title": "Fisherman in a Red Shirt",
+    "artist": "Niko Pirosmani",
+    "year": "1908",
+    "link": "https://en.wikipedia.org/wiki/Niko_Pirosmani",
+    "look": "Pirosmani painted on black oilcloth, letting the dark surface do much of the work. Find the fisherman standing ankle-deep in the water with his fish and pail, then notice the yellow circle around his head: a straw hat, or perhaps a halo. Look at how just a few yellow strokes suggest leaves, and how his breeches are only hinted at with simple vertical lines."
+  },
+  "quote": {
+    "text": "That which we give makes us richer, that which is hoarded is lost.",
+    "by": "Shota Rustaveli"
+  },
+  "story": {
+    "name": "Elza Batsikadze",
+    "place": "Kvemo Nikozi, Gori Municipality",
+    "title": "A village mill that saves a whole community the trip to town",
+    "body": "Former teacher and cheesemaker Elza Batsikadze proposed a community mill for her village after hearing about a UN Women small-grants programme. The mill now sits in her yard, and around 80 neighbours use it for free to grind corn for their animals. Before, people had to travel to Gori or buy ground corn, so the mill saves both time and money; one neighbour says she can now raise twice as many chicks. Elza is already dreaming up her next projects, including a sewing workshop to create jobs for local women.",
+    "source": "UN Women Georgia",
+    "url": "https://georgia.unwomen.org/en/stories/feature-story/2026/06/a-mill-in-kvemo-nikozi-a-small-initiative-transforming-community-life"
+  },
+  "life": [
+    "A traditional Georgian feast, the supra, is led by a tamada, or toastmaster, who proposes a series of poetic toasts and guides the songs and stories through the meal.",
+    "Each autumn, from about September to mid-October, families in the Kakheti region gather for Rtveli, the grape harvest, picking grapes and making treats like churchkhela.",
+    "Georgia has more than 500 native grape varieties, including Saperavi and Rkatsiteli, and wine sits at the heart of the supra table."
+  ],
+  "reads": [
+    {"cat": "Creativity and making", "sub": "Graphic design and typography", "title": "Writing for Tobias Frere-Jones", "line": "A type writer on interviewing a celebrated type designer and telling the stories behind his typefaces Archer and Surveyor.", "url": "https://realdougwilson.com/writing/writing-for-tobias-frere-jones"},
+    {"cat": "Nature and outdoors", "sub": "Rivers and coastlines", "title": "A journey of discovery walking the River Trent", "line": "One walker follows the Trent from its source to the sea and finds a new love for England's waterways.", "url": "https://canalrivertrust.org.uk/things-to-do/walking/walking-features-and-articles/a-journey-of-discovery-walking-the-river-trent"},
+    {"cat": "Ideas and thinking", "sub": "The future and technology's effect on people", "title": "Seven Ways Technology is Making Us More Human, Not Less", "line": "An upbeat case that, shaped with care, technology can help us learn, understand ourselves and connect.", "url": "https://workforcefuturist.substack.com/p/seven-ways-technology-is-making-us"},
+    {"cat": "Learning and work", "sub": "Learning design", "title": "6 Instructional Design Principles", "line": "A clear tour of six principles for building learning that is effective, efficient and engaging.", "url": "https://www.instructure.com/resources/blog/key-principles-instructional-design-how-craft-effective-learning-experiences"},
+    {"cat": "Living well", "sub": "Digital minimalism", "title": "A 30-Day Plan for Digital Decluttering", "line": "Step back from optional screen use for a month, fill the time with good things, then bring back only what you value.", "url": "https://www.lesswrong.com/posts/rojYKnqHNfMypMdNY/how-to-do-a-digital-declutter"},
+    {"cat": "Tech, but gentle", "sub": "Retro computing", "title": "BBC Micro: Restoration part 1", "line": "A hands-on account of bringing a classic BBC Micro's power supply back to life.", "url": "https://linuxjedi.co.uk/bbc-micro-restoration-part-1/"},
+    {"cat": "Odd and delightful", "sub": "Collections and obsessions", "title": "The Ultimate List of Wonderfully Specific Museums", "line": "Dozens of museums devoted to one oddly narrow thing, from umbrellas to pencil sharpeners.", "url": "https://www.atlasobscura.com/lists/the-ultimate-list-of-wonderfully-specific-museums"}
+  ],
+  "sources": [
+    "https://popkult.org/nino-katamadze-georgian-jazz/",
+    "https://en.wikipedia.org/wiki/Mgzavrebi",
+    "https://wordsoftheworlds.substack.com/p/shemomedjamo-to-eat-past-fullness",
+    "https://theculturetrip.com/asia/georgia/articles/georgian-words-that-cant-be-translated-into-english",
+    "https://spikeartmagazine.com/articles/review-niko-pirosmani-fondation-beyeler-2023",
+    "https://learnart.app/artworks/fisherman-in-a-red-shirt-by-niko-pirosmani",
+    "https://www.gradesaver.com/the-knight-in-the-panthers-skin/study-guide/quotes",
+    "https://georgia.unwomen.org/en/stories/feature-story/2026/06/a-mill-in-kvemo-nikozi-a-small-initiative-transforming-community-life",
+    "https://georgia.travel/georgian-traditions-and-rituals/georgian-supra",
+    "https://georgiatoday.ge/from-vine-to-table-a-guide-to-rtveli-in-georgia/",
+    "https://realdougwilson.com/writing/writing-for-tobias-frere-jones",
+    "https://canalrivertrust.org.uk/things-to-do/walking/walking-features-and-articles/a-journey-of-discovery-walking-the-river-trent",
+    "https://workforcefuturist.substack.com/p/seven-ways-technology-is-making-us",
+    "https://www.instructure.com/resources/blog/key-principles-instructional-design-how-craft-effective-learning-experiences",
+    "https://www.lesswrong.com/posts/rojYKnqHNfMypMdNY/how-to-do-a-digital-declutter",
+    "https://linuxjedi.co.uk/bbc-micro-restoration-part-1/",
+    "https://www.atlasobscura.com/lists/the-ultimate-list-of-wonderfully-specific-museums"
+  ]
+}
