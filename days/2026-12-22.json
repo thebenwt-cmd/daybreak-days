@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-22",
+  "song": {
+    "country": "Mexico",
+    "mapName": "Mexico",
+    "themeId": "mexico",
+    "title": "Mirando a las Muchachas",
+    "artist": "Mexican Institute of Sound",
+    "genre": "Electronica / sample-based folk fusion",
+    "era": "2006",
+    "spotify": "https://open.spotify.com/search/Mexican%20Institute%20of%20Sound%20Mirando%20a%20las%20Muchachas",
+    "about": "Mexican Institute of Sound (Instituto Mexicano del Sonido) is the one-man project of Mexico City DJ and producer Camilo Lara, active since 2004. He blends Mexican folk and traditional music with modern electronic beats, and is counted among the pioneers of Mexican electronica.",
+    "story": "The song is track 3 on Méjico Máxico, the project's debut album, released on Nacional Records in early 2006. The album was built by sampling Mexican and Latin American folk records and earned plenty of praise on release.",
+    "listen": "Listen for the way old folk-record snippets are chopped up and looped over a bouncy, dance-ready beat.",
+    "next": "Nortec Collective"
+  },
+  "word": {
+    "word": "Apapachar",
+    "lang": "Spanish (from Náhuatl) · Mexico",
+    "meaning": "To give someone tender, comforting affection, like a grandmother's hug or a warm bowl of soup when you feel low. Often described as 'to hug with the soul', it has no neat English equivalent."
+  },
+  "quote": {
+    "text": "Merece lo que sueñas. (Deserve your dream.)",
+    "by": "Octavio Paz"
+  },
+  "story": {
+    "name": "Colectiva Ecología en la Montaña",
+    "place": "San Miguel de Allende, Guanajuato",
+    "title": "Neighbours bring a city stream back to life, one Saturday at a time",
+    "body": "Volunteers coordinated by Gabriel González and Juanita Nolasco have been spending their Saturdays clearing rubbish from a stretch of the Arroyo de las Cachinches stream. Locals, neighbours and foreign residents work side by side, and a single cleanup in June filled 120 bags. The group has also raised donations to pay gardeners and hire trucks to haul the waste away. Their aim is to restore the soil and plant trees and greenery along the banks.",
+    "source": "Mexico News Daily",
+    "url": "https://mexiconewsdaily.com/news/mnd-local-san-miguel-de-allende-community-projects/"
+  },
+  "life": [
+    "The main meal of the day in Mexico, la comida, is usually eaten in the afternoon, roughly between 1:30 and 4 pm, often as several courses shared with family.",
+    "Many Mexicans love the sobremesa, lingering at the table to chat long after the plates are cleared, and in restaurants the bill only comes when you ask for it.",
+    "In the early evening many people enjoy a merienda, a light snack such as sweet bread (pan dulce) with coffee or hot chocolate."
+  ],
+  "reads": [
+    {"cat": "Creativity and making", "sub": "Writing craft and storytelling", "title": "How to Write a Scene: The Definitive Guide to Scene Structure", "line": "A clear breakdown of the six elements that make a scene work, with a practice exercise to try.", "url": "https://thewritepractice.com/how-to-write-a-scene"},
+    {"cat": "Nature and outdoors", "sub": "Hiking and walking routes", "title": "30 of the UK's most beautiful winter walks", "line": "Thirty crisp-season routes across the UK, each with distance, difficulty and a map.", "url": "https://www.countryfile.com/walks/britains-best-winter-walks"},
+    {"cat": "Ideas and thinking", "sub": "Stoicism", "title": "On the Shortness of Life: Book Summary, Key Lessons, and Best Quotes", "line": "Seneca's case that life is long enough if we stop frittering it away, distilled into key lessons.", "url": "https://dailystoic.com/on-the-shortness-of-life-seneca/"},
+    {"cat": "Learning and work", "sub": "Accessibility", "title": "The Curb Cut Effect: How Accessible Architecture is Benefiting Everybody", "line": "How design made for disabled people, like dropped kerbs, ends up making life easier for everyone.", "url": "https://www.archdaily.com/1005564/the-curb-cut-effect-how-accessible-architecture-is-benefiting-everybody"},
+    {"cat": "Living well", "sub": "Minimalism", "title": "10 Things to Remove from the Holidays to Enjoy Them More", "line": "Joshua Becker suggests ten things to drop this season to make more room for presence and people.", "url": "https://www.goodreads.com/author_blog_posts/24291069-10-things-to-remove-from-the-holidays-to-enjoy-them-more"},
+    {"cat": "Tech, but gentle", "sub": "Cool tools and apps", "title": "Birders behold: Cornell's Merlin app is now a one-stop shop for bird identification", "line": "A free app that names birds from a photo, a description or just a few seconds of their song.", "url": "https://www.popsci.com/technology/cornell-merlin-app-bird-id/"},
+    {"cat": "Odd and delightful", "sub": "Good-news stories", "title": "School bus driver knits hats for every student on her route: 'I hope they know somebody loves them'", "line": "An Oklahoma bus driver is knitting a warm winter hat for each child she drives to school.", "url": "https://www.goodgoodgood.co/articles/school-bus-driver-knits-hats-for-students"}
+  ],
+  "sources": [
+    "https://wikiwand.com/en/Mexican_Institute_of_Sound",
+    "https://en.wikipedia.org/wiki/M%C3%A9jico_M%C3%A1xico",
+    "https://hispanicmpr.com/2006/03/01/",
+    "https://mexiconewsdaily.com/mexico-living/feelings-you-can-only-experience-in-mexican-spanish/",
+    "https://www.wikiwand.com/en/quotes/Octavio_Paz",
+    "https://mexiconewsdaily.com/news/mnd-local-san-miguel-de-allende-community-projects/",
+    "https://www.remitly.com/blog/food/meal-times-in-mexico/",
+    "https://mexiconewsdaily.com/culture/the-etiquette-of-the-sobremesa-mexicos-after-dinner-artform",
+    "https://thewritepractice.com/how-to-write-a-scene",
+    "https://www.countryfile.com/walks/britains-best-winter-walks",
+    "https://dailystoic.com/on-the-shortness-of-life-seneca/",
+    "https://www.archdaily.com/1005564/the-curb-cut-effect-how-accessible-architecture-is-benefiting-everybody",
+    "https://www.goodreads.com/author_blog_posts/24291069-10-things-to-remove-from-the-holidays-to-enjoy-them-more",
+    "https://www.popsci.com/technology/cornell-merlin-app-bird-id/",
+    "https://www.goodgoodgood.co/articles/school-bus-driver-knits-hats-for-students"
+  ]
+}
