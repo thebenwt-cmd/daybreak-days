@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-23",
+  "song": {
+    "country": "Zambia", "mapName": "Zambia", "themeId": "zambia",
+    "title": "Khala My Friend", "artist": "Amanaz",
+    "genre": "Zamrock (psychedelic rock)", "era": "1970s",
+    "spotify": "https://open.spotify.com/search/Amanaz%20Khala%20My%20Friend",
+    "about": "Amanaz were a five-piece band formed in Kitwe, on Zambia's Copperbelt, in 1973, led by singer Keith Kabwe. Their name is an acronym for 'Ask Me About Nice Artistes in Zambia'. Their only album, Africa, mixes late-60s rock influences such as Jimi Hendrix with traditional Zambian music and is now seen as a highlight of the Zamrock scene.",
+    "story": "The song comes from Africa, recorded in 1973 at a studio in Chingola and released on LP in 1975. Long hard to find, the album was reissued in 2008 and again in 2015, and this gentle acoustic ballad found a new audience when it played over the closing credits of an episode of Ted Lasso in 2021.",
+    "listen": "Listen for Keith Kabwe's warm, deep baritone floating over the relaxed acoustic strum – a softer side of a band better known for fuzz guitar.",
+    "next": "WITCH – fellow Zamrock pioneers whose song 'Introduction' was among the early recordings of Zambian rock."
+  },
+  "word": {
+    "word": "Mwaiseni",
+    "lang": "Bemba · Zambia",
+    "meaning": "The Bemba word for 'welcome', the warm greeting offered when someone arrives at your home or village."
+  },
+  "quote": {
+    "text": "Utukoshi tuli tubili tatupusa – when two work together, they succeed.",
+    "by": "Zambian proverb (Chibale)"
+  },
+  "story": {
+    "name": "Chikuni Parish Taonga",
+    "place": "Gwembe Valley, Southern Province, Zambia",
+    "title": "Village squads are replanting a drought-hit valley, one seedling at a time",
+    "body": "In Zambia's Gwembe Valley, a faith-based group called Chikuni Parish Taonga is helping communities bring trees and food back to land worn down by drought and charcoal burning. Local volunteers have organised themselves into teams: school garden committees grow fruit and vegetables, agroforestry squads gather indigenous seeds and plant trees, and environmental squads spread the word about caring for the forest. With support from the UN's Small Grants Programme, they have planted hundreds of seedlings such as mango, guava, moringa and tamarind, and families are now planting trees at home too.",
+    "source": "UNDP Zambia",
+    "url": "https://www.undp.org/zambia/stories/fighting-climate-change-one-seedling-time"
+  },
+  "life": [
+    "Afternoon tea is a fixture in many Zambian homes, often nicknamed '16 hours' and served around 4pm with fritters, bread or biscuits.",
+    "As a sign of respect, younger Zambians often kneel when greeting or serving their elders.",
+    "Zambia has dozens of ethnic groups, each with its own traditional ceremonies, such as the Kuomboka, N'cwala and Umutomboko, many of them celebrating harvests or retelling history."
+  ],
+  "reads": [
+    {"cat": "Creativity and making", "sub": "Generative art and creative coding", "title": "Unexpected Learnings From Coding Artwork Every Day For Five Years", "line": "Designer Saskia Freeke on what making one code-drawn artwork a day taught her about perfectionism, themes and finding time to create.", "url": "https://www.smashingmagazine.com/2020/09/learnings-coding-artwork"},
+    {"cat": "Nature and outdoors", "sub": "Wild swimming", "title": "How outdoor swimming creates ripples of joy", "line": "Writer Joe Minihane on why lakes, rivers and the sea can lift the mind, with insights from experts.", "url": "https://happiful.com/how-outdoor-swimming-creates-ripples-of-joy"},
+    {"cat": "Ideas and thinking", "sub": "Philosophy made simple", "title": "How to read philosophy", "line": "A friendly guide to reading great philosophers actively – arguing back while still reading them generously.", "url": "https://psyche.co/guides/how-to-read-philosophy-with-an-adversarial-approach"},
+    {"cat": "Learning and work", "sub": "How people learn", "title": "These 2 tricks can help you learn and memorize new things", "line": "Spacing out study and testing yourself are two research-backed ways to make learning stick.", "url": "https://www.weforum.org/stories/2022/11/spacing-retrieval-practice-memory-tricks-benefits/"},
+    {"cat": "Living well", "sub": "Habits and attention", "title": "Making Things Easier with Tiny Habits", "line": "How small, easy routines – each with a little celebration – can take the friction out of daily chores.", "url": "https://chadd.org/attention-article/making-things-easier/"},
+    {"cat": "Tech, but gentle", "sub": "Indie web and personal websites", "title": "Into the Personal-Website-Verse", "line": "A warm case for having your own little corner of the web, and simple ways to start one.", "url": "https://matthiasott.com/articles/into-the-personal-website-verse"},
+    {"cat": "Odd and delightful", "sub": "Weird Wikipedia rabbit holes", "title": "In Honor of Wikipedia's Near-Completion, Here Are Its Most Awesomely Weird Entries", "line": "Ten wonderfully strange Wikipedia pages, from tiny places with under ten residents to a legendary creature.", "url": "https://www.smithsonianmag.com/legacy_blog/in-honor-of-wikipedias-near-completion-here-are-its-most-awesomely-weird-entries/"},
+    {"cat": "UK and places", "sub": "Somerset and Devon", "title": "Dark Sky Discovery Trail | Exmoor", "line": "A short, level moorland walk to the ruins of Larkbarrow Farm under some of England's darkest skies.", "url": "https://www.exmoor-nationalpark.gov.uk/exmoor-for-everyone/things-to-do/walking/darksky"}
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Amanaz",
+    "https://www.okayafrica.com/from-the-vaults-1970s-zambian-fuzz-from-amanaz/200317",
+    "https://faroutmagazine.co.uk/the-brilliance-of-zamrock-aids-epidemic/",
+    "https://omniglot.com/language/phrases/bemba.htm",
+    "https://amalimba.org/proverbs-in-zambia-simple-proverbs-1/",
+    "https://www.undp.org/zambia/stories/fighting-climate-change-one-seedling-time",
+    "https://theculturetrip.com/africa/zambia/articles/12-traditions-only-zambians-can-understand",
+    "https://www.smashingmagazine.com/2020/09/learnings-coding-artwork",
+    "https://happiful.com/how-outdoor-swimming-creates-ripples-of-joy",
+    "https://psyche.co/guides/how-to-read-philosophy-with-an-adversarial-approach",
+    "https://www.weforum.org/stories/2022/11/spacing-retrieval-practice-memory-tricks-benefits/",
+    "https://chadd.org/attention-article/making-things-easier/",
+    "https://matthiasott.com/articles/into-the-personal-website-verse",
+    "https://www.smithsonianmag.com/legacy_blog/in-honor-of-wikipedias-near-completion-here-are-its-most-awesomely-weird-entries/",
+    "https://www.exmoor-nationalpark.gov.uk/exmoor-for-everyone/things-to-do/walking/darksky"
+  ]
+}
