@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-26",
+  "song": {
+    "country": "Denmark",
+    "mapName": "Denmark",
+    "themeId": "denmark",
+    "title": "Riverside",
+    "artist": "Agnes Obel",
+    "genre": "Chamber folk / piano pop",
+    "era": "2010s",
+    "spotify": "https://open.spotify.com/search/Agnes%20Obel%20Riverside",
+    "about": "Agnes Obel is a Danish singer-songwriter known for hushed, intimate songs built around piano. Her debut album Philharmonics (2010) wove together piano, cello and harp into small, glowing vignettes that blend folk, classical and indie pop.",
+    "story": "Riverside was released as a single in May 2010, ahead of Philharmonics, where it sits as the second track. Its quiet beauty travelled far: it has been used in TV dramas from Grey's Anatomy to the Danish series Efterforskningen.",
+    "listen": "Listen for how the rolling piano figure keeps moving like water underneath her calm, close-up voice.",
+    "next": "Efterklang"
+  },
+  "word": {
+    "word": "Arbejdsglæde",
+    "lang": "Danish · Denmark",
+    "meaning": "Literally 'work gladness': the joy and satisfaction that comes from your work itself. English has no neat equivalent; 'job satisfaction' doesn't quite capture the warmth of it."
+  },
+  "quote": {
+    "text": "It is not enough merely to exist… I need freedom, sunshine, and a little flower for a companion.",
+    "by": "Hans Christian Andersen (The Butterfly)"
+  },
+  "story": {
+    "name": "Selina Juul",
+    "place": "Copenhagen, Denmark",
+    "title": "The Facebook group that helped a nation waste less food",
+    "body": "Selina Juul moved to Denmark from Russia as a teenager and was quietly dismayed by how much good food ended up in the bin. In 2008 she started a Facebook group called Stop Wasting Food, and within two weeks she was on national media talking about it. Rather than targeting farms and factories, she focused on everyday shoppers, and supermarkets soon followed with discounts on near-expiry food. Government figures cited at the time showed Danes throwing away a quarter less food than five years earlier.",
+    "source": "NPR",
+    "url": "https://www.npr.org/sections/thesalt/2015/09/01/436292784/denmark-might-be-winning-the-global-race-to-prevent-food-waste"
+  },
+  "life": [
+    "Before Easter, Danish children send 'gækkebreve', delicate paper-cut letters with a teasing rhyme signed only in dots, and the recipient must guess who sent it.",
+    "At Fastelavn, seven weeks before Easter, children dress up and take turns whacking a sweet-filled barrel, then eat cream-filled fastelavnsboller buns.",
+    "New high-school graduates in white caps tour town on an open truck, stopping at each classmate's home, where parents serve food and drinks."
+  ],
+  "reads": [
+    {"cat": "Creativity and making", "sub": "Film-making", "title": "Beginners' filming tips", "line": "Ten simple habits — steady shots, good framing, clean sound — that instantly lift phone or camera filming.", "url": "https://learnaboutfilm.com/making-a-film/organising-filmmaking-process/filmingtips/"},
+    {"cat": "Nature and outdoors", "sub": "Hiking and walking routes", "title": "Planning a walking route", "line": "The Ramblers' friendly guide to pacing, timing, weather and plan-B options for a good day out on foot.", "url": "https://www.ramblers.org.uk/go-walking-hub/planning-walking-route"},
+    {"cat": "Ideas and thinking", "sub": "Philosophy made simple", "title": "How Stoicism Can Help You Deal With Everyday Problems", "line": "How focusing on what you can control helps with procrastination, frustration and life's small setbacks.", "url": "https://www.thecollector.com/stoicism-how-deal-problems"},
+    {"cat": "Learning and work", "sub": "Careers and portfolios", "title": "The Portfolio Career: Curiosity Is Your Best Career Strategy", "line": "Why mixing a main job with advising, teaching or side ventures can grow from curiosity and generosity.", "url": "https://www.imperial.ac.uk/business-school/blogs/alumni/the-portfolio-career-curiosity-your-best-career-strategy-chloe-chambers/"},
+    {"cat": "Living well", "sub": "Simple living", "title": "From Chaos to Calm: My Journey to a Simple Life", "line": "Leo Babauta on clarifying what matters, spending less and finding contentment.", "url": "https://zenhabits.net/simple-life/"},
+    {"cat": "Tech, but gentle", "sub": "Retro computing", "title": "Beige is back: Remembering the BBC Micro with Raspberry Pi 500+", "line": "A Raspberry Pi gets a beige-and-red makeover in tribute to the 1981 BBC Micro.", "url": "https://www.raspberrypi.com/news/beige-is-back-remembering-the-bbc-micro-with-raspberry-pi-500-plus/"},
+    {"cat": "Odd and delightful", "sub": "Puzzles and riddles", "title": "The Soma Cube, Again", "line": "A playful look at Dane Piet Hein's 1933 seven-piece cube puzzle and all 240 of its solutions.", "url": "https://blogs.mathworks.com/cleve/2022/06/10/the-soma-cube-again/"}
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Philharmonics_(album)",
+    "https://omniglot.com/bloggle/?p=591",
+    "https://surlalunefairytales.com/oldsite/authors/andersen/paull/butterfly.html",
+    "https://www.npr.org/sections/thesalt/2015/09/01/436292784/denmark-might-be-winning-the-global-race-to-prevent-food-waste",
+    "https://www.globalcitizen.org/en/content/denmark-food-waste-selina-juul-25-five-years-stop/",
+    "https://odense.dk/ico/life-in-odense/living/traditions",
+    "https://learnaboutfilm.com/making-a-film/organising-filmmaking-process/filmingtips/",
+    "https://www.ramblers.org.uk/go-walking-hub/planning-walking-route",
+    "https://www.thecollector.com/stoicism-how-deal-problems",
+    "https://www.imperial.ac.uk/business-school/blogs/alumni/the-portfolio-career-curiosity-your-best-career-strategy-chloe-chambers/",
+    "https://zenhabits.net/simple-life/",
+    "https://www.raspberrypi.com/news/beige-is-back-remembering-the-bbc-micro-with-raspberry-pi-500-plus/",
+    "https://blogs.mathworks.com/cleve/2022/06/10/the-soma-cube-again/"
+  ]
+}
