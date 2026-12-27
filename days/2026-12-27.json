@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-27",
+  "song": {
+    "country": "Türkiye", "mapName": "Turkey", "themeId": "turkey",
+    "title": "Gönül Dağı", "artist": "Neşet Ertaş",
+    "genre": "Anatolian folk (türkü, bağlama)", "era": "1970s",
+    "spotify": "https://open.spotify.com/search/Ne%C5%9Fet%20Erta%C5%9F%20G%C3%B6n%C3%BCl%20Da%C4%9F%C4%B1",
+    "about": "Neşet Ertaş (1938–2012) grew up in Kırşehir in Central Anatolia, the son of folk poet and wedding musician Muharrem Ertaş. Playing bağlama and violin, he carried the Abdal-Turkmen folk tradition forward as a modern-day ashik, and the novelist Yaşar Kemal nicknamed him 'the Plectrum of the Steppe'.",
+    "story": "Ertaş wrote both the words and the music, and first released it on a 45 rpm single around 1970–71; it later named a 1999 album. Its title means 'mountain of the heart', and the lyrics paint a love kept quietly hidden, like a storm on that mountain that no one else can see.",
+    "listen": "Listen for how the voice and the bağlama answer each other phrase by phrase, the plucked strings echoing the melody he has just sung.",
+    "next": "Muharrem Ertaş"
+  },
+  "word": {"word": "Yakamoz", "lang": "Turkish · Türkiye", "meaning": "The silvery shimmer of moonlight reflected on water. It was named among the world's most beautiful words in an international competition."},
+  "quote": {"text": "A good companion shortens the longest road.", "by": "Turkish proverb"},
+  "story": {
+    "name": "Çankaya's sanitation workers", "place": "Çankaya, Ankara",
+    "title": "Rubbish collectors turned discarded books into a public library",
+    "body": "In 2018, sanitation workers in Çankaya began setting aside books they found thrown away on their rounds. They opened a library in the hallways of an old brick factory that houses their department, starting with more than 6,000 books. The collection has since grown past 40,000, with a full-time librarian, two-week loans and a foreign-language section in over a dozen languages. A converted garbage truck now works as a mobile library, taking books out to local schools.",
+    "source": "Good Good Good",
+    "url": "https://www.goodgoodgood.co/articles/turkey-garbage-collectors-public-library"
+  },
+  "life": [
+    "Türkiye drinks more tea per person than any other country, sipped all day long from small slim-waisted glasses.",
+    "Tea is brewed in a stacked double pot called a çaydanlık: strong tea steeps on top while water boils below, and each glass is mixed to taste.",
+    "Around 60% of Turkish tea is grown in Rize on the green Black Sea coast, and an invitation to meet is often simply 'let's drink tea'."
+  ],
+  "reads": [
+    {"cat": "Creativity and making", "sub": "Crafts: pottery, woodwork, knitting, bookbinding", "title": "Bookbinding for beginners: What to know and how to get started", "line": "A friendly primer on the tools, terms and simple stitches for binding your first handmade book.", "url": "https://tinyworkshops.com/bookbinding-for-beginners/"},
+    {"cat": "Nature and outdoors", "sub": "Wild swimming", "title": "A beginner's guide to wild swimming", "line": "An Olympian explains why open water lifts body and mind, with simple safety habits for first dips.", "url": "https://osmaps.com/discover/guides/a-beginners-guide-to-wild-swimming/"},
+    {"cat": "Ideas and thinking", "sub": "Mental models and decision-making", "title": "Developing a Mental Framework for Effective Thinking", "line": "Why borrowing lenses from physics, biology and psychology helps you see problems more clearly.", "url": "https://fs.blog/2015/03/mental-framework/"},
+    {"cat": "Learning and work", "sub": "How people learn", "title": "The Spacing Effect: How to Improve Learning and Maximize Retention", "line": "Spreading review out over time beats cramming for making things stick.", "url": "https://fs.blog/spacing-effect/"},
+    {"cat": "Living well", "sub": "Small homes", "title": "7 Big Lessons to Learn From Tiny Home Design", "line": "Clever planning, multi-use furniture and big windows from tiny homes that work in any space.", "url": "https://www.dwell.com/guide/tiny-home-living-tips-46271c36"},
+    {"cat": "Tech, but gentle", "sub": "Retro computing", "title": "Restoring a ZX Spectrum+ Toastrack", "line": "A hobbyist lovingly revives a rare Spectrum 128K, new keyboard membrane and HDMI output included.", "url": "https://celso.io/posts/2025/06/28/toastrack/"},
+    {"cat": "Odd and delightful", "sub": "Good-news stories", "title": "Repair your broken items for free at Repair Cafe Chicago", "line": "Volunteers at a library mend neighbours' lamps, clothes and gadgets for free once a month.", "url": "https://news.medill.northwestern.edu/chicago/free-repair-cafe-chicago/"}
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ne%C5%9Fet_Erta%C5%9F",
+    "https://www.gigwise.com/?p=24588",
+    "https://www.dailysabah.com/life/feature/worlds-top-15-most-beautiful-words-include-turkish-yakamoz",
+    "https://olli.gmu.edu/docstore/600docs/1403-651-1Turkish%20Proverbs.pdf",
+    "https://www.goodgoodgood.co/articles/turkey-garbage-collectors-public-library",
+    "https://www.euronews.com/travel/2024/05/27/turks-are-the-worlds-biggest-tea-drinkers-what-makes-cay-so-special",
+    "https://tinyworkshops.com/bookbinding-for-beginners/",
+    "https://osmaps.com/discover/guides/a-beginners-guide-to-wild-swimming/",
+    "https://fs.blog/2015/03/mental-framework/",
+    "https://fs.blog/spacing-effect/",
+    "https://www.dwell.com/guide/tiny-home-living-tips-46271c36",
+    "https://celso.io/posts/2025/06/28/toastrack/",
+    "https://news.medill.northwestern.edu/chicago/free-repair-cafe-chicago/"
+  ]
+}
