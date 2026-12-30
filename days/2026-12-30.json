@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-30",
+ "song": {
+  "country": "Tajikistan",
+  "mapName": "Tajikistan",
+  "themeId": "tajikistan",
+  "title": "Chak-chaki boron",
+  "artist": "Daler Nazarov",
+  "genre": "Tajik folk-rock / pop",
+  "era": "1980s",
+  "spotify": "https://open.spotify.com/search/Daler%20Nazarov%20Chak-chaki%20boron",
+  "about": "Daler Nazarov, born in Dushanbe in 1959 and of Pamiri heritage, is a singer, composer and actor who blends rock, pop and folk, often singing in the Pamiri language Shughni. His band, formed in the late 1970s, was so loved that fans called it the Beatles of Tajikistan, and he has also scored films such as Luna Papa.",
+  "story": "Chak-chaki boron is one of the 1980s hits that made Nazarov famous not only at home but across Uzbekistan and Kazakhstan. Decades later it is still the song he is best known for in Uzbekistan, and he has said he loves how songs shared between neighbouring peoples become common property.",
+  "listen": "Listen for the way the arrangement mixes a rock band's drive with melodies rooted in Tajik and Pamiri folk singing.",
+  "next": "Muboraksho Mirzoshoyev, the Pamiri singer who joined Nazarov's band in 1988"
+ },
+ "word": {
+  "word": "Navruz",
+  "lang": "Tajik · Tajikistan",
+  "meaning": "Literally 'new day', the name of the spring festival around the equinox, when families share sumalak and celebrate the year's fresh start."
+ },
+ "quote": {
+  "text": "Glad at the friend's return, the Oxus deep / Up to our girths in laughing waves shall leap.",
+  "by": "Rudaki, Tajik-Persian poet (trans. A. J. Arberry)"
+ },
+ "story": {
+  "name": "Mahbuba",
+  "place": "Dara village, Baljuvon district, Khatlon",
+  "title": "A village poultry farmer goes solar and lifts other women with her",
+  "body": "After years of blackouts that left her family poultry business relying on firewood and diesel, Mahbuba read about a green-energy grant in a newspaper and applied. With UNDP support she installed a 5 kW solar system, which now powers her farm all year and has more than halved her energy costs. Her farm employs local women to collect, clean and sell eggs. Neighbours are now looking into solar too, and she has built a network with other women entrepreneurs in her region.",
+  "source": "UNDP",
+  "url": "https://www.undp.org/node/441846"
+ },
+ "life": [
+  "The choykhona, or teahouse, is the most common gathering place in Tajikistan, a little like a neighbourhood coffee house.",
+  "Green tea is offered with nearly every meal and between meals as a sign of hospitality, poured from a lidded pot into small handleless bowls called piola.",
+  "Osh, the national rice dish, is traditionally shared from one large plate in the middle of the table, often eaten by hand."
+ ],
+ "reads": [
+  {
+   "cat": "Creativity and making",
+   "sub": "Graphic design and typography",
+   "title": "18 of the Most Influential Typefaces and the Design History Behind Them",
+   "line": "From Roman column lettering to Helvetica and Comic Sans, the stories behind fonts you see every day.",
+   "url": "https://mymodernmet.com/influential-typefaces/"
+  },
+  {
+   "cat": "Nature and outdoors",
+   "sub": "Rivers and coastlines",
+   "title": "How does a river know where to bend? Turns out, it's chaos",
+   "line": "Simulations show why rivers that cut off their own loops become wonderfully unpredictable.",
+   "url": "https://www.theweathernetwork.com/en/news/science/earth-science/how-does-a-river-know-where-to-bend-turns-out-its-chaos?cc=US"
+  },
+  {
+   "cat": "Ideas and thinking",
+   "sub": "Ethics puzzles",
+   "title": "The Ship of Theseus: Is a Repaired Ship Still the Same Ship?",
+   "line": "The ancient plank-by-plank puzzle about identity and change, and why it still has no tidy answer.",
+   "url": "https://www.livescience.com/human-behavior/what-is-the-ship-of-theseus-thought-experiment"
+  },
+  {
+   "cat": "Learning and work",
+   "sub": "E-learning and instructional design",
+   "title": "How to Create Effective Bite-Sized Learning",
+   "line": "Five practical tips for short, focused training modules that fit into a busy day.",
+   "url": "https://www.articulate.com/blog/bite-sized-learning-tips/"
+  },
+  {
+   "cat": "Living well",
+   "sub": "Sleep",
+   "title": "Dreams: Why They Happen & What They Mean",
+   "line": "A calm guide to REM sleep and the competing ideas about why we dream.",
+   "url": "https://www.sleepfoundation.org/sleep-topics/dream-and-sleep"
+  },
+  {
+   "cat": "Tech, but gentle",
+   "sub": "AI explained plainly",
+   "title": "How LLMs actually work (explained like I'm 5)",
+   "line": "Next-word prediction, training nudges and attention, explained without jargon.",
+   "url": "https://madewithlove.com/blog/how-llms-actually-work-explained-like-im-5/"
+  },
+  {
+   "cat": "Odd and delightful",
+   "sub": "Puzzles and riddles",
+   "title": "What's a 9-Letter Word for a 100-Year-Old Puzzle?",
+   "line": "How a 1913 'word-cross' grew into the 1920s crossword craze.",
+   "url": "https://www.smithsonianmag.com/history/whats-a-9-letter-word-for-a-100-year-old-puzzle-180948613/"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Daler_Nazarov",
+  "https://www.afisha.uz/uz/concerts/2024/04/23/daler-nazarov",
+  "https://www.euronews.com/2026/03/27/navruz-tajikistans-timeless-celebration-of-culture-and-life",
+  "https://www.irajbashiri.com/Poets/Rudaki.html",
+  "https://www.undp.org/node/441846",
+  "https://en.wikipedia.org/wiki/Tajik_cuisine"
+ ]
+}
