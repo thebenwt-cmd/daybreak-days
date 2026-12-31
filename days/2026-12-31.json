@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-31",
+ "song": {
+  "country": "Algeria",
+  "mapName": "Algeria",
+  "themeId": "algeria",
+  "title": "Raoui",
+  "artist": "Souad Massi",
+  "genre": "Algerian folk / acoustic singer-songwriter",
+  "era": "2001",
+  "spotify": "https://open.spotify.com/search/Souad%20Massi%20Raoui",
+  "about": "Souad Massi was born in Algiers in 1972 and grew up in the Bab El Oued neighbourhood. She spent years singing with the Kabyle rock band Atakor before going solo, and her songwriting draws on American folk and country, flamenco, fado and African styles, sung mostly in Arabic and French.",
+  "story": "Raoui, meaning 'storyteller', is the title track and opening song of her 2001 solo debut. The album was a critical and commercial success in France, critics compared its sound to 1960s American folk, and it earned her a Best Newcomer nomination at the Radio 3 World Music Awards.",
+  "listen": "Listen for the gentle acoustic guitar carrying her warm, clear voice, like a folk song told around a table.",
+  "next": "Cheikha Rimitti, the Algerian singer known as the queen mother of raï"
+ },
+ "word": {
+  "word": "Azul",
+  "lang": "Tamazight (Berber) · Algeria",
+  "meaning": "The everyday Amazigh greeting for 'hello', sometimes glossed as 'from the heart', a warm way to open any meeting."
+ },
+ "quote": {
+  "text": "In the middle of winter I at last discovered that there was in me an invincible summer.",
+  "by": "Albert Camus, Algerian-born writer (Return to Tipasa)"
+ },
+ "story": {
+  "name": "Ziad Abderrehmane and Wihda Sportif Batna",
+  "place": "Timgad, Algeria",
+  "title": "A basketball weekend among Roman ruins that sparked a clean-up movement",
+  "body": "The local basketball club Wihda Sportif Batna, led by president Ziad Abderrehmane, hosted a big 3x3 tournament in Timgad with teams from all over Algeria. Alongside the games, players and local environmental groups planted trees and ran workshops on caring for nature. More than 140 people joined in, including the national under-18 team and children from a local association. Afterwards the club launched a street-cleaning campaign that grew far beyond the weekend.",
+  "source": "FIBA Foundation",
+  "url": "https://about.fiba.basketball/en/news/algeria-hoops-for-green-using-basketball-to-drive-environmental-and-social"
+ },
+ "life": [
+  "Yennayer, the Amazigh New Year in mid-January, has been a national holiday in Algeria since 2018, the first North African country to make it one.",
+  "At Yennayer some Algerian families shower the youngest child with 'treize', a mix of sweets, chocolate and nuts.",
+  "Couscous served with a stew is the staple dish of Algerian cooking, and homemade cakes such as tamina and baklawa vary from household to household."
+ ],
+ "reads": [
+  {
+   "cat": "Creativity and making",
+   "sub": "Illustration and drawing",
+   "title": "Sketchbook Keeping Tips",
+   "line": "An illustrator with 30 years of sketchbooks shares four ways to build a relaxed, daily-ish drawing habit.",
+   "url": "https://abigailhalpin.substack.com/p/sketchbook-keeping-tips"
+  },
+  {
+   "cat": "Nature and outdoors",
+   "sub": "Hiking and walking routes",
+   "title": "Best walks in the Peak District",
+   "line": "Routes from northern gritstone moors to the limestone dales of the south.",
+   "url": "https://www.countryfile.com/walks/best-walks-in-the-peak-district"
+  },
+  {
+   "cat": "Ideas and thinking",
+   "sub": "Philosophy made simple",
+   "title": "Stoicism as a Philosophy of Life",
+   "line": "A jargon-free guide to using Stoic ideas about control, judgement and perspective in everyday life.",
+   "url": "https://donaldrobertson.name/2019/04/30/stoicism-as-a-philosophy-of-life-2/"
+  },
+  {
+   "cat": "Learning and work",
+   "sub": "Teaching craft",
+   "title": "5 Powerful Questions Teachers Can Ask Students",
+   "line": "Simple questions like 'What do you think?' that invite learners to reason out loud.",
+   "url": "https://www.edutopia.org/blog/five-powerful-questions-teachers-ask-students-rebecca-alber"
+  },
+  {
+   "cat": "Living well",
+   "sub": "Habits and attention",
+   "title": "How to Reclaim Your Attention Span",
+   "line": "Practical habits to strengthen focus in a distracting world.",
+   "url": "https://experiencelife.lifetime.life/article/reclaim-your-attention-span/"
+  },
+  {
+   "cat": "Tech, but gentle",
+   "sub": "Cool tools and apps",
+   "title": "The 7 best note-taking apps in 2027",
+   "line": "A roundup of note apps from simple free ones to powerful organisers, and how to choose.",
+   "url": "https://www.zapier.com/blog/best-note-taking-apps"
+  },
+  {
+   "cat": "Odd and delightful",
+   "sub": "Maps and data visualisation",
+   "title": "Pollinate Ep. 7- Ross Thorn & The Realm of Playful Maps",
+   "line": "A cartographer on what game and board-game maps can teach real-world mapmaking.",
+   "url": "https://stamen.com/ross-thorn-the-realm-of-playful-maps/"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Raoui",
+  "https://en.wikipedia.org/wiki/Souad_Massi",
+  "https://en.wikipedia.org/wiki/Cheikha_Rimitti",
+  "https://artmuseum.princeton.edu/story/azul-amazigh-indigenous-relationality",
+  "https://www.stephenhicks.org/wp-content/uploads/2022/06/CamusA-Return-to-Tipasa-1952.pdf",
+  "https://www.middleeasteye.net/discover/yennayer-what-you-need-know-about-amazigh-new-year",
+  "https://www.worldatlas.com/articles/algerian-culture-customs-and-traditions.html",
+  "https://about.fiba.basketball/en/news/algeria-hoops-for-green-using-basketball-to-drive-environmental-and-social",
+  "https://abigailhalpin.substack.com/p/sketchbook-keeping-tips",
+  "https://www.countryfile.com/walks/best-walks-in-the-peak-district",
+  "https://donaldrobertson.name/2019/04/30/stoicism-as-a-philosophy-of-life-2/",
+  "https://www.edutopia.org/blog/five-powerful-questions-teachers-ask-students-rebecca-alber",
+  "https://experiencelife.lifetime.life/article/reclaim-your-attention-span/",
+  "https://www.zapier.com/blog/best-note-taking-apps",
+  "https://stamen.com/ross-thorn-the-realm-of-playful-maps/"
+ ]
+}
